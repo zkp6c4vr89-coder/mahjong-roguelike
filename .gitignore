@@ -1,0 +1,8 @@
+# Reference-only sound pack: never commit or export
+PC _ Computer - Balatro - Miscellaneous - Sound Effects.zip
+
+# Godot cache and build output
+.godot/
+build/web/
+build/*.zip
+.DS_Store
